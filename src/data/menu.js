@@ -1,3 +1,5 @@
+const BASE = import.meta.env.BASE_URL;
+
 export const CATEGORIES = [
   { id: 'cold', title: 'Холодные закуски', short: 'Холодные закуски' },
   { id: 'hot', title: 'Горячие закуски', short: 'Горячие закуски' },
@@ -18,7 +20,7 @@ export const DISHES = [
     weight: 180,
     price: 1490,
     kbju: { protein: 21, fat: 14, carbs: 4, kcal: 235 },
-    img: '/images/tartar.jpg',
+    img: `${BASE}images/tartar.jpg`,
     badge: 'Хит',
   },
   {
@@ -29,7 +31,7 @@ export const DISHES = [
     weight: 160,
     price: 1290,
     kbju: { protein: 19, fat: 6, carbs: 7, kcal: 165 },
-    img: '/images/ceviche.jpg',
+    img: `${BASE}images/ceviche.jpg`,
   },
   {
     id: 'stracciatella',
@@ -39,7 +41,7 @@ export const DISHES = [
     weight: 170,
     price: 1190,
     kbju: { protein: 12, fat: 22, carbs: 5, kcal: 270 },
-    img: '/images/stracciatella.jpg',
+    img: `${BASE}images/stracciatella.jpg`,
     badge: 'Вегетарианское',
   },
   {
@@ -50,7 +52,7 @@ export const DISHES = [
     weight: 150,
     price: 990,
     kbju: { protein: 16, fat: 24, carbs: 8, kcal: 315 },
-    img: '/images/pate.jpg',
+    img: `${BASE}images/pate.jpg`,
   },
 
   // ── Горячие закуски ───────────────────────────────────────────────
@@ -62,7 +64,7 @@ export const DISHES = [
     weight: 165,
     price: 1590,
     kbju: { protein: 24, fat: 12, carbs: 6, kcal: 230 },
-    img: '/images/scallop.jpg',
+    img: `${BASE}images/scallop.jpg`,
     badge: 'Хит',
   },
   {
@@ -73,7 +75,7 @@ export const DISHES = [
     weight: 140,
     price: 1390,
     kbju: { protein: 26, fat: 8, carbs: 6, kcal: 200 },
-    img: '/images/crudo.jpg',
+    img: `${BASE}images/crudo.jpg`,
   },
   {
     id: 'foie-gras',
@@ -83,7 +85,7 @@ export const DISHES = [
     weight: 150,
     price: 1890,
     kbju: { protein: 9, fat: 32, carbs: 18, kcal: 400 },
-    img: '/images/foie-gras.jpg',
+    img: `${BASE}images/foie-gras.jpg`,
   },
   {
     id: 'crab-dumplings',
@@ -93,7 +95,7 @@ export const DISHES = [
     weight: 220,
     price: 1290,
     kbju: { protein: 22, fat: 14, carbs: 34, kcal: 350 },
-    img: '/images/crab-dumplings.jpg',
+    img: `${BASE}images/crab-dumplings.jpg`,
   },
 
   // ── Мясные блюда ──────────────────────────────────────────────────
@@ -105,7 +107,7 @@ export const DISHES = [
     weight: 280,
     price: 2190,
     kbju: { protein: 32, fat: 18, carbs: 22, kcal: 390 },
-    img: '/images/duck.jpg',
+    img: `${BASE}images/duck.jpg`,
     badge: 'Хит',
   },
   {
@@ -116,7 +118,7 @@ export const DISHES = [
     weight: 300,
     price: 2490,
     kbju: { protein: 34, fat: 24, carbs: 9, kcal: 385 },
-    img: '/images/lamb.jpg',
+    img: `${BASE}images/lamb.jpg`,
   },
   {
     id: 'beef-tenderloin',
@@ -126,7 +128,7 @@ export const DISHES = [
     weight: 290,
     price: 2690,
     kbju: { protein: 38, fat: 20, carbs: 24, kcal: 430 },
-    img: '/images/beef-tenderloin.jpg',
+    img: `${BASE}images/beef-tenderloin.jpg`,
   },
   {
     id: 'rabbit-confit',
@@ -136,7 +138,7 @@ export const DISHES = [
     weight: 270,
     price: 1990,
     kbju: { protein: 36, fat: 14, carbs: 16, kcal: 335 },
-    img: '/images/rabbit-confit.jpg',
+    img: `${BASE}images/rabbit-confit.jpg`,
   },
 
   // ── Рыбные блюда ──────────────────────────────────────────────────
@@ -148,7 +150,7 @@ export const DISHES = [
     weight: 420,
     price: 2290,
     kbju: { protein: 42, fat: 12, carbs: 3, kcal: 290 },
-    img: '/images/sea-bass.jpg',
+    img: `${BASE}images/sea-bass.jpg`,
     badge: 'Хит',
   },
   {
@@ -159,7 +161,7 @@ export const DISHES = [
     weight: 210,
     price: 2390,
     kbju: { protein: 34, fat: 16, carbs: 12, kcal: 325 },
-    img: '/images/black-cod.jpg',
+    img: `${BASE}images/black-cod.jpg`,
   },
   {
     id: 'salmon',
@@ -169,7 +171,7 @@ export const DISHES = [
     weight: 230,
     price: 1790,
     kbju: { protein: 32, fat: 22, carbs: 8, kcal: 350 },
-    img: '/images/salmon.jpg',
+    img: `${BASE}images/salmon.jpg`,
   },
 
   // ── Авторские десерты ─────────────────────────────────────────────
@@ -181,7 +183,7 @@ export const DISHES = [
     weight: 140,
     price: 790,
     kbju: { protein: 5, fat: 16, carbs: 30, kcal: 285 },
-    img: '/images/red-riding-hood.jpg',
+    img: `${BASE}images/red-riding-hood.jpg`,
     badge: 'Хит',
   },
   {
@@ -192,7 +194,7 @@ export const DISHES = [
     weight: 160,
     price: 690,
     kbju: { protein: 6, fat: 22, carbs: 42, kcal: 390 },
-    img: '/images/honey-cake.jpg',
+    img: `${BASE}images/honey-cake.jpg`,
   },
   {
     id: 'pear-tart',
@@ -202,7 +204,7 @@ export const DISHES = [
     weight: 150,
     price: 690,
     kbju: { protein: 5, fat: 18, carbs: 38, kcal: 330 },
-    img: '/images/pear-tart.jpg',
+    img: `${BASE}images/pear-tart.jpg`,
   },
   {
     id: 'fondant',
@@ -212,7 +214,7 @@ export const DISHES = [
     weight: 130,
     price: 790,
     kbju: { protein: 7, fat: 20, carbs: 40, kcal: 365 },
-    img: '/images/fondant.jpg',
+    img: `${BASE}images/fondant.jpg`,
   },
 
   // ── Фирменные блюда ───────────────────────────────────────────────
@@ -224,7 +226,7 @@ export const DISHES = [
     weight: 210,
     price: 1590,
     kbju: { protein: 18, fat: 14, carbs: 9, kcal: 235 },
-    img: '/images/olivier.jpg',
+    img: `${BASE}images/olivier.jpg`,
     badge: 'Фирменное',
   },
   {
@@ -235,7 +237,7 @@ export const DISHES = [
     weight: 180,
     price: 1290,
     kbju: { protein: 22, fat: 16, carbs: 18, kcal: 305 },
-    img: '/images/smelt.jpg',
+    img: `${BASE}images/smelt.jpg`,
   },
   {
     id: 'shchi',
@@ -245,7 +247,7 @@ export const DISHES = [
     weight: 320,
     price: 890,
     kbju: { protein: 14, fat: 18, carbs: 20, kcal: 300 },
-    img: '/images/shchi.jpg',
+    img: `${BASE}images/shchi.jpg`,
   },
   {
     id: 'veal-cheeks',
@@ -255,7 +257,7 @@ export const DISHES = [
     weight: 260,
     price: 1890,
     kbju: { protein: 34, fat: 16, carbs: 20, kcal: 365 },
-    img: '/images/veal-cheeks.jpg',
+    img: `${BASE}images/veal-cheeks.jpg`,
   },
 
   // ── Напитки ───────────────────────────────────────────────────────
@@ -268,7 +270,7 @@ export const DISHES = [
     unit: 'мл',
     price: 490,
     kbju: { protein: 0, fat: 0, carbs: 24, kcal: 95 },
-    img: '/images/lemonade.jpg',
+    img: `${BASE}images/lemonade.jpg`,
     badge: 'Безалкогольный',
   },
   {
@@ -280,7 +282,7 @@ export const DISHES = [
     unit: 'мл',
     price: 590,
     kbju: { protein: 0, fat: 0, carbs: 18, kcal: 70 },
-    img: '/images/mocktail.jpg',
+    img: `${BASE}images/mocktail.jpg`,
     badge: 'Безалкогольный',
   },
   {
@@ -292,7 +294,7 @@ export const DISHES = [
     unit: 'мл',
     price: 450,
     kbju: { protein: 0, fat: 0, carbs: 2, kcal: 5 },
-    img: '/images/tea.jpg',
+    img: `${BASE}images/tea.jpg`,
   },
   {
     id: 'coffee',
@@ -303,7 +305,7 @@ export const DISHES = [
     unit: 'мл',
     price: 390,
     kbju: { protein: 0, fat: 0, carbs: 3, kcal: 10 },
-    img: '/images/coffee.jpg',
+    img: `${BASE}images/coffee.jpg`,
   },
 ];
 
