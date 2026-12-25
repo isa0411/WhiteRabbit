@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-ink-800 font-sans text-cream antialiased;
+    min-width: 1280px;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: rgba(200, 169, 126, 0.35);
+    color: #fff;
+  }
+
+  input,
+  select,
+  textarea {
+    color-scheme: dark;
+  }
+
+  input[type='number']::-webkit-outer-spin-button,
+  input[type='number']::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus {
+    -webkit-text-fill-color: #f5f1ea;
+    box-shadow: 0 0 0 1000px #1b1b1b inset;
+    transition: background-color 9999s ease-in-out 0s;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #121212;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #34302a;
+    border-radius: 999px;
+    border: 2px solid #121212;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #c8a97e;
+  }
+}
+
+@layer components {
+  .container-wr {
+    @apply mx-auto w-full max-w-[1384px] px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex h-[52px] items-center justify-center gap-2.5 rounded-full bg-gold px-8 text-[15px] font-semibold text-ink transition-all duration-300 hover:-translate-y-0.5 hover:bg-gold-bright hover:shadow-gold active:translate-y-0 disabled:pointer-events-none disabled:opacity-50;
+  }
+
+  .btn-outline {
+    @apply inline-flex h-[52px] items-center justify-center gap-2.5 rounded-full border border-white/25 bg-transparent px-8 text-[15px] font-semibold text-cream transition-all duration-300 hover:-translate-y-0.5 hover:border-gold hover:bg-gold/10 hover:text-gold active:translate-y-0;
+  }
+
+  .btn-soft {
+    @apply inline-flex h-[46px] items-center justify-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-6 text-[13.5px] font-medium text-cream transition-all duration-200 hover:border-gold/50 hover:text-gold;
+  }
+
+  .btn-link {
+    @apply inline-flex items-center gap-2 text-[13.5px] font-medium text-gold transition-colors hover:text-gold-bright;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.24em] text-gold;
+  }
+  .eyebrow::before {
+    content: '';
+    width: 28px;
+    height: 1px;
+    background: rgba(200, 169, 126, 0.65);
+  }
+
+  .card {
+    @apply rounded-3xl border border-white/[0.06] bg-[#1A1A1A];
+  }
+
+  .field {
+    @apply h-[50px] w-full rounded-xl border border-white/10 bg-[#1B1B1B] px-4 text-[14.5px] text-cream outline-none transition-colors placeholder:text-faint/80 focus:border-gold/70 focus:bg-[#202020];
+  }
+
+  .field-invalid {
+    @apply border-red-400/70 focus:border-red-400;
+  }
+
+  .field-label {
+    @apply mb-2 block text-[12.5px] font-medium tracking-wide text-muted;
+  }
+
+  .field-error {
+    @apply mt-1.5 text-[12px] leading-snug text-red-300;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
