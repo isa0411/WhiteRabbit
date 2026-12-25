@@ -17,6 +17,8 @@ import {
 } from '../components/Icons';
 import { RESTAURANT, dishesWord } from '../lib/format';
 
+const BASE = import.meta.env.BASE_URL;
+
 const TILES = [
   {
     icon: IconCloche,
@@ -58,7 +60,6 @@ export default function Home() {
     window.scrollTo({ top, behavior: 'instant' });
   }, []);
 
-  // Переходы из футера/шапки: выбрать категорию и прокрутить к меню
   useEffect(() => {
     const st = location.state;
     if (st?.category || st?.scrollToMenu) {
@@ -69,7 +70,6 @@ export default function Home() {
     }
   }, [location.key, location.state, scrollToMenu]);
 
-  // Клик по «Меню» в верхней полосе, когда мы уже на главной
   useEffect(() => {
     const handler = () => {
       setActiveCat('all');
@@ -94,14 +94,13 @@ export default function Home() {
         <div className="container-wr">
           <div className="relative h-[668px] overflow-hidden rounded-[34px] border border-white/[0.07] shadow-lift">
             <img
-              src="/images/hero.jpg"
+              src={`${BASE}images/hero.jpg`}
               alt="Панорамный зал ресторана White Rabbit на 16 этаже с видом на вечернюю Москву"
               className="absolute inset-0 h-full w-full object-cover object-center"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-black/95 via-black/66 to-black/15" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/35" />
 
-            {/* Карточка-плашка справа сверху */}
             <div className="absolute right-10 top-10 w-[250px] rounded-3xl border border-white/10 bg-black/45 p-6 backdrop-blur-md">
               <div className="text-[10.5px] font-semibold uppercase tracking-[0.24em] text-gold">
                 Fine dining · $$$$
@@ -164,7 +163,6 @@ export default function Home() {
           </p>
         </div>
 
-        {/* Вкладки категорий */}
         <div className="sticky top-[82px] z-30 -mx-8 mt-8 border-b border-white/[0.07] bg-[#121212]/92 px-8 py-4 backdrop-blur-xl">
           <div className="flex flex-wrap items-center gap-x-8 gap-y-3" role="tablist" aria-label="Категории меню">
             <TabButton active={activeCat === 'all'} onClick={() => selectCategory('all')}>
@@ -187,7 +185,6 @@ export default function Home() {
           </span>
         </div>
 
-        {/* Секции категорий */}
         <div className="space-y-16 pt-8">
           {shownCategories.map((c) => {
             const dishes = dishesByCategory(c.id);
@@ -219,14 +216,14 @@ export default function Home() {
           <div className="relative pb-10">
             <div className="aspect-[4/3.25] overflow-hidden rounded-[32px] border border-white/10 shadow-lift">
               <img
-                src="/images/about-interior.jpg"
+                src={`${BASE}images/about-interior.jpg`}
                 alt="Зал ресторана White Rabbit под стеклянным куполом с панорамным видом на Москву"
                 className="h-full w-full object-cover"
               />
             </div>
             <div className="absolute -bottom-0 right-2 w-[250px] rotate-[3deg] overflow-hidden rounded-3xl border-[5px] border-[#121212] shadow-lift">
               <img
-                src="/images/about-table.jpg"
+                src={`${BASE}images/about-table.jpg`}
                 alt="Сервировка стола в ресторане White Rabbit"
                 className="h-[168px] w-full object-cover"
               />
@@ -284,10 +281,9 @@ export default function Home() {
           </div>
         </div>
 
-        {/* 4 плитки преимуществ */}
         <div className="relative mt-24 overflow-hidden rounded-[32px] border border-white/[0.07]">
           <img
-            src="/images/about-table.jpg"
+            src={`${BASE}images/about-table.jpg`}
             alt=""
             aria-hidden="true"
             className="absolute inset-0 h-full w-full object-cover"
